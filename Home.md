@@ -1,0 +1,1 @@
+After completing the pubg to gain project, a maximum document size is 16mb error appeared in mongoose, so the project was built from the beginning and was completed and uploaded in the name pubg to gain 
